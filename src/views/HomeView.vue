@@ -190,7 +190,7 @@ const projects = [
     ],
     techs: ["Vue.js", "Node.js", "MQTT", "MySQL", "Modbus"],
     role: "Full-Stack Developer",
-    images: ["/sentrahub/dashboard.png"],
+    images: ["/sentrahub/login.png", "/sentrahub/dashboard.png", "/sentrahub/project-detail.png"],
   },
 ];
 
